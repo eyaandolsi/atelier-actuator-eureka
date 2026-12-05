@@ -25,7 +25,7 @@ public class ApiGatewayApplication {
         @Bean
         public RouteLocator gatewayRoutes(RouteLocatorBuilder builder) {
             return builder.routes()
-                    .route("Candidat", r -> r.path("/candidat/**")
+                    .route("Candidat", r -> r.path("/mic1/**")
                             .uri("lb://candidat"))
                     .build();
         }
